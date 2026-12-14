@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "zealand",
+    "icon": "./assets/zealand.png",
+    "slug": "zealand",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "backgroundColor": "#2563eb"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.fixmystuff.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Fix My Stuff uses your location to find the closest technicians to you."
+      }
+    },
+    "android": {
+      "package": "com.zealand.app",
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Fix My Stuff uses your location to find the closest technicians to you."
+        }
+      ],
+      "expo-splash-screen",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Zealand needs access to your photos so you can upload your passport photograph."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/expo.icon/tabIcons/zealand.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "scheme": "fixmystuff",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "51de9fd7-021d-4112-921b-fcc7888d4685"
+      }
+    }
+  }
+}
